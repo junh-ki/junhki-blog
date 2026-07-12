@@ -30,7 +30,7 @@
   <text x="730" y="140" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">  focus: <tspan fill="#a5d6ff">'Backend &amp; Cloud'</tspan>,</text>
   <text x="730" y="170" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">  stack: [</text>
   <text x="730" y="200" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'Java'</tspan>, <tspan fill="#a5d6ff">'Spring Boot'</tspan>,</text>
-  <text x="730" y="230" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'Quarkus'</tspan>, <tspan fill="#a5d6ff">'Python'</tspan>,</text>
+  <text x="730" y="230" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'Quarkus'</tspan>, <tspan fill="#a5d6ff">'Kotlin'</tspan>,</text>
   <text x="730" y="260" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'React'</tspan>, <tspan fill="#a5d6ff">'TypeScript'</tspan>,</text>
   <text x="730" y="290" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'Docker'</tspan>, <tspan fill="#a5d6ff">'Kubernetes'</tspan>,</text>
   <text x="730" y="320" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" opacity="0.65">    <tspan fill="#a5d6ff">'AWS'</tspan>, <tspan fill="#a5d6ff">'PostgreSQL'</tspan></text>
@@ -43,7 +43,7 @@
   <rect x="80" y="190" width="5" height="250" fill="url(#accent)" rx="2"/>
 
   <!-- Role label -->
-  <text x="108" y="228" font-family="'Courier New', Courier, monospace" font-size="18" fill="#3fb950" letter-spacing="1">Software Engineer</text>
+  <text x="108" y="228" font-family="'Courier New', Courier, monospace" font-size="18" fill="#3fb950" letter-spacing="1">Senior Software Engineer</text>
 
   <!-- Name -->
   <text x="104" y="328" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, sans-serif" font-size="82" font-weight="800" fill="#f0f6fc" letter-spacing="-3">Junhyung Ki</text>
