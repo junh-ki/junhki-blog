@@ -16,7 +16,7 @@ export default function HomePage(): JSX.Element {
           <div className="col-lg-8 p-4 p-lg-5">
             <h2 className="display-6 fw-semibold mb-3">Building reliable backend systems and modern web experiences</h2>
             <p className="lead text-secondary mb-4">
-              I am a software engineer with 6+ years of experience across insurance, travel, automotive, and startup domains. My primary focus is scalable Java backend systems (Quarkus and Spring Boot) with multi-tenant cloud-native architecture and React/TypeScript frontend delivery. Lately I have also been building with Python and FastAPI, drawn to its ergonomics for async API design and the richness of its ecosystem.
+              I am a Senior Software Engineer with 6+ years of experience across insurance, travel, automotive, and startup domains. My primary focus is scalable Java, Kotlin backend systems (Spring Boot and Quarkus) with multi-tenant cloud-native architecture and React/TypeScript frontend delivery. Lately I have also been building with Python and FastAPI, drawn to its ergonomics for async API design and the richness of its ecosystem.
             </p>
             <div className="d-flex gap-2 flex-wrap">
               <Link to="/portfolio" className="btn btn-dark">
@@ -37,7 +37,7 @@ export default function HomePage(): JSX.Element {
         <div className="col-md-4">
           <div className="p-3 border rounded-3 h-100 bg-white shadow-sm">
             <h5 className="mb-2">Backend Engineering</h5>
-            <p className="mb-0 text-secondary">Java and Python backend systems (Spring Boot, Quarkus, FastAPI), REST API design, and production-focused backend development with jOOQ and PostgreSQL.</p>
+            <p className="mb-0 text-secondary">Java, Kotlin, and Python backend systems (Spring Boot, Quarkus, FastAPI), REST API design, and production-focused backend development with jOOQ and PostgreSQL.</p>
           </div>
         </div>
         <div className="col-md-4">
