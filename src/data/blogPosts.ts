@@ -1,3 +1,8 @@
+export type BlogSection = {
+  heading: string;
+  body: string;
+};
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -5,33 +10,34 @@ export type BlogPost = {
   readTime: string;
   excerpt: string;
   tags: string[];
-  url?: string;
+  cardImageUrl?: string;
+  cardImageAlt?: string;
+  youtubeUrl?: string;
+  content: {
+    intro: string;
+    sections: BlogSection[];
+  };
 };
 
-export const blogPosts: BlogPost[] = [
+export const blogPosts: BlogPost[] = ([
   {
-    slug: 'global-insurance-platform-lessons',
-    title: 'Lessons from Building a Global Insurance Platform',
-    publishedAt: '2026-03-11',
-    readTime: '6 min read',
-    excerpt: 'How I approached maintainability while refactoring shared DTO and data-access layers in a complex insurance domain.',
-    tags: ['Java', 'Spring Boot', 'Architecture']
+    slug: 'toronto-ontario-canada',
+    title: '[Travel] Toronto, Ontario / Canada',
+    publishedAt: 'July 19, 2026',
+    readTime: '3 min read',
+    excerpt:
+      'A short travel video from a trip to Toronto, Ontario, wandering the city between the CN Tower, the harbourfront, and the downtown core.',
+    tags: ['Travel', 'Canada', 'Vlog'],
+    youtubeUrl: 'https://www.youtube.com/watch?v=jhxCQ7XYwlU',
+    content: {
+      intro:
+        'This is a hobby side of the blog: outside of engineering write-ups, I like documenting trips on video. This one is from Toronto, Ontario, one of the more walkable cities I have visited, with the lake, the skyline, and the neighbourhoods all within reach on foot or transit.',
+      sections: [
+        {
+          heading: 'About the Trip',
+          body: 'Toronto packs a lot into a compact downtown: the CN Tower, the harbourfront along Lake Ontario, and a dense grid of neighbourhoods each with a distinct character. The video below is a short cut of the walk, no narration, just the city.',
+        },
+      ],
+    },
   },
-  {
-    slug: 'seo-pipelines-and-cms-operations',
-    title: 'Async SEO Pipelines and Internal CMS Tooling',
-    publishedAt: '2026-02-21',
-    readTime: '5 min read',
-    excerpt: 'A short write-up on integrating keyword trend data into scalable content workflows for marketing teams.',
-    tags: ['Data Pipelines', 'Backend', 'SEO']
-  },
-  {
-    slug: 'cross-system-debugging-playbook',
-    title: 'My Cross-System Debugging Playbook',
-    publishedAt: '2026-01-29',
-    readTime: '7 min read',
-    excerpt: 'Practical habits I use to isolate recurring integration failures and improve production reliability across services.',
-    tags: ['Reliability', 'Debugging', 'Production']
-  }
-];
-
+] as BlogPost[]).sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
