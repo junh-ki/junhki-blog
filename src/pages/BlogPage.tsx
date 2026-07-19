@@ -2,6 +2,7 @@ import { JSX, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { blogPosts, type BlogPost } from '../data/blogPosts';
 import TagList from '../components/TagList';
+import { getYoutubeThumbnailUrl } from '../utils/youtube';
 
 export default function BlogPage(): JSX.Element {
   useEffect((): void => {
@@ -15,26 +16,52 @@ export default function BlogPage(): JSX.Element {
         <p className="text-secondary mb-0">Travel clips and other things outside of engineering work.</p>
       </div>
       <div className="row g-3">
-        {blogPosts.map((post: BlogPost) => (
+        {blogPosts.map((post: BlogPost) => {
+          const videoThumbnailUrl = post.youtubeUrl ? getYoutubeThumbnailUrl(post.youtubeUrl) : null;
+          const thumbnailUrl = videoThumbnailUrl ?? post.cardImageUrl;
+          return (
           <div key={post.slug} className="col-lg-4 col-md-6">
             <article className="blog-card h-100 border rounded-3 bg-white shadow-sm d-flex flex-column overflow-hidden">
               <Link to={`/blog/${post.slug}`} style={{ display: 'block', textDecoration: 'none', position: 'relative' }}>
-                {post.cardImageUrl ? (
-                  <div style={{ height: '160px', overflow: 'hidden', background: '#f8f9fa' }}>
+                {thumbnailUrl ? (
+                  <div style={{ height: '160px', overflow: 'hidden', background: '#f8f9fa', position: 'relative' }}>
                     <img
-                      src={post.cardImageUrl}
+                      src={thumbnailUrl}
                       alt={post.cardImageAlt ?? post.title}
-                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
                     />
+                    {videoThumbnailUrl && (
+                      <div
+                        className="d-flex align-items-center justify-content-center"
+                        style={{
+                          position: 'absolute',
+                          inset: 0,
+                          background: 'rgba(0,0,0,0.15)',
+                        }}
+                      >
+                        <span
+                          className="d-flex align-items-center justify-content-center"
+                          style={{
+                            width: '44px',
+                            height: '44px',
+                            borderRadius: '50%',
+                            background: 'rgba(0,0,0,0.6)',
+                            color: '#fff',
+                            fontSize: '1.1rem',
+                            paddingLeft: '3px',
+                          }}
+                        >
+                          ▶
+                        </span>
+                      </div>
+                    )}
                   </div>
                 ) : (
                   <div
                     className="d-flex align-items-center justify-content-center"
                     style={{ height: '160px', background: 'linear-gradient(135deg, #212529 0%, #343a40 100%)' }}
                   >
-                    <span style={{ color: 'rgba(255,255,255,0.25)', fontSize: '2.5rem' }}>
-                      {post.youtubeUrl ? '▶' : '✎'}
-                    </span>
+                    <span style={{ color: 'rgba(255,255,255,0.25)', fontSize: '2.5rem' }}>✎</span>
                   </div>
                 )}
                 <span
@@ -76,7 +103,8 @@ export default function BlogPage(): JSX.Element {
               </div>
             </article>
           </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

@@ -1,31 +1,12 @@
 import { JSX } from 'react';
+import { extractYoutubeVideoId } from '../utils/youtube';
 
 type Props = {
   url: string;
 };
 
-function extractVideoId(url: string): string | null {
-  try {
-    const parsed = new URL(url);
-    if (parsed.hostname === 'youtu.be') {
-      return parsed.pathname.slice(1) || null;
-    }
-    if (parsed.hostname.includes('youtube.com')) {
-      if (parsed.pathname === '/watch') {
-        return parsed.searchParams.get('v');
-      }
-      if (parsed.pathname.startsWith('/embed/')) {
-        return parsed.pathname.split('/embed/')[1] || null;
-      }
-    }
-    return null;
-  } catch {
-    return null;
-  }
-}
-
 export default function YoutubePlayer({ url }: Props): JSX.Element | null {
-  const videoId = extractVideoId(url);
+  const videoId = extractYoutubeVideoId(url);
   if (!videoId) {
     return null;
   }

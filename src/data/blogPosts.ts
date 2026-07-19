@@ -30,6 +30,7 @@ export const blogPosts: BlogPost[] = ([
     excerpt:
       'A farewell video made just before moving on from Toronto, Ontario, where I lived and worked from mid-2015 into 2016, one of Canada\'s most multicultural cities.',
     tags: ['Travel', 'Canada', 'Vlog'],
+    cardImageAlt: 'A glimpse of the City of Toronto',
     youtubeUrl: 'https://www.youtube.com/watch?v=jhxCQ7XYwlU',
     content: {
       intro:
