@@ -65,6 +65,7 @@ export default function BlogPage(): JSX.Element {
                     {post.title}
                   </Link>
                 </h5>
+                {post.filmedAt && <small className="text-secondary d-block mb-2">Filmed: {post.filmedAt}</small>}
                 <p className="text-secondary mb-3 flex-grow-1">{post.excerpt}</p>
                 <TagList tags={post.tags} />
                 <div className="mt-3">

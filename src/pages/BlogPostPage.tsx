@@ -60,6 +60,7 @@ export default function BlogPostPage(): JSX.Element {
           </small>
         </div>
         <h2 className="mb-3">{post.title}</h2>
+        {post.filmedAt && <p className="text-secondary mb-2">Filmed: {post.filmedAt}</p>}
         <TagList tags={post.tags} />
 
         <hr className="my-4" />
