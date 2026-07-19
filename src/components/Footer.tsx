@@ -23,12 +23,6 @@ export default function Footer(): JSX.Element {
           >
             LinkedIn
           </a>
-          <a
-            href="mailto:kijoonh91@gmail.com"
-            className="text-secondary text-decoration-none footer-link"
-          >
-            Email
-          </a>
         </div>
       </div>
     </footer>

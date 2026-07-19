@@ -1,37 +1,50 @@
+export type BlogSection = {
+  heading: string;
+  body: string;
+};
+
 export type BlogPost = {
   slug: string;
   title: string;
   publishedAt: string;
+  filmedAt?: string;
   readTime: string;
   excerpt: string;
   tags: string[];
-  url?: string;
+  cardImageUrl?: string;
+  cardImageAlt?: string;
+  youtubeUrl?: string;
+  content: {
+    intro: string;
+    sections: BlogSection[];
+  };
 };
 
-export const blogPosts: BlogPost[] = [
+export const blogPosts: BlogPost[] = ([
   {
-    slug: 'global-insurance-platform-lessons',
-    title: 'Lessons from Building a Global Insurance Platform',
-    publishedAt: '2026-03-11',
-    readTime: '6 min read',
-    excerpt: 'How I approached maintainability while refactoring shared DTO and data-access layers in a complex insurance domain.',
-    tags: ['Java', 'Spring Boot', 'Architecture']
+    slug: 'toronto-ontario-canada',
+    title: '[Travel] Toronto, Ontario / Canada',
+    publishedAt: 'July 19, 2026',
+    filmedAt: 'February - March 2016',
+    readTime: '3 min read',
+    excerpt:
+      'A farewell video made just before moving on from Toronto, Ontario, where I lived and worked from mid-2015 into 2016, one of Canada\'s most multicultural cities.',
+    tags: ['Travel', 'Canada', 'Vlog'],
+    cardImageAlt: 'A glimpse of the City of Toronto',
+    youtubeUrl: 'https://www.youtube.com/watch?v=jhxCQ7XYwlU',
+    content: {
+      intro:
+        'This is a hobby side of the blog: outside of engineering write-ups, I put this one together near the end of a stretch living and working in Toronto. I moved there in July 2015, and by early 2016 I knew I would be leaving soon, so before I left I made this video as a send-off to the city.',
+      sections: [
+        {
+          heading: 'About the City',
+          body: 'Toronto is one of the most multicultural cities in Canada, and living there for that year left a real impression: the CN Tower, the harbourfront along Lake Ontario, and a mix of neighbourhoods that make up the downtown core. This is a glimpse of the city I actually lived in, not just a tourist pass-through.',
+        },
+        {
+          heading: 'Behind the Video',
+          body: 'Filmed on a Sony A5000 (ILCE5000LW) mirrorless camera with the 16-50mm kit lens. Soundtrack: Beck\'s "Ramona" (acoustic version and the studio version), plus a suite from The Devil Wears Prada score by Theodore Shapiro.',
+        },
+      ],
+    },
   },
-  {
-    slug: 'seo-pipelines-and-cms-operations',
-    title: 'Async SEO Pipelines and Internal CMS Tooling',
-    publishedAt: '2026-02-21',
-    readTime: '5 min read',
-    excerpt: 'A short write-up on integrating keyword trend data into scalable content workflows for marketing teams.',
-    tags: ['Data Pipelines', 'Backend', 'SEO']
-  },
-  {
-    slug: 'cross-system-debugging-playbook',
-    title: 'My Cross-System Debugging Playbook',
-    publishedAt: '2026-01-29',
-    readTime: '7 min read',
-    excerpt: 'Practical habits I use to isolate recurring integration failures and improve production reliability across services.',
-    tags: ['Reliability', 'Debugging', 'Production']
-  }
-];
-
+] as BlogPost[]).sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());

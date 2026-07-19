@@ -10,7 +10,7 @@ export default function PortfolioPage(): JSX.Element {
       <section className="cv-section shadow-sm border rounded-3 p-4 p-md-5 mb-4">
         <h2 className="mb-2">Professional Summary</h2>
         <p className="text-secondary mb-0">
-          Senior Software Engineer with 6+ years of experience building scalable backend and full-stack systems across healthcare, insurance, travel, and automotive domains. Strong in microservices and cloud-native architecture on AWS/Azure, with Java, Kotlin (Spring Boot, Quarkus) and PostgreSQL-backed, multi-tenant backends, Kafka-driven data pipelines, and React/TypeScript frontends verified end-to-end with Playwright. Known for elevating engineering standards through clean, maintainable code and technical ownership.
+          Senior Software Engineer with 6+ years of experience building scalable backend and full-stack systems across leasing, healthcare, insurance, travel, and automotive domains. Strong in microservices and cloud-native architecture on AWS/Azure, with Java, Kotlin (Spring Boot, Quarkus) and PostgreSQL-backed, multi-tenant backends, Kafka-driven data pipelines, and React/TypeScript frontends verified end-to-end with Playwright. Known for elevating engineering standards through clean, maintainable code and technical ownership.
         </p>
       </section>
 

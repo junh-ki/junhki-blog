@@ -3,6 +3,8 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import Nav from './components/Nav';
+import BlogPage from './pages/BlogPage';
+import BlogPostPage from './pages/BlogPostPage';
 import ContactPage from './pages/ContactPage';
 import HomePage from './pages/HomePage';
 import LabPage from './pages/LabPage';
@@ -39,6 +41,8 @@ export default function App(): JSX.Element {
           <Route path="/portfolio" element={<PortfolioPage />} />
           <Route path="/lab" element={<LabPage />} />
           <Route path="/lab/:slug" element={<LabPostPage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/home" replace />} />
         </Routes>
